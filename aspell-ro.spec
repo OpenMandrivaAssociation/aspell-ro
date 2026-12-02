@@ -16,10 +16,10 @@
 Summary:	%{languageenglazy} files for aspell
 Name:		aspell-%{languagecode}
 Version:	3.3.10
-Release:	11
+Release:	12
 Group:		System/Internationalization
 License:	Free
-Url:		https://aspell.net/
+Url:		https://ftp.gnu.org/gnu/aspell/dict/
 Source0:	ftp://ftp.gnu.org/gnu/aspell/dict/ro/aspell5-ro-%{src_ver}.tar.bz2
 
 BuildRequires:	autoconf
